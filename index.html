@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Savvy Automation: AI workflows for retail marketing teams</title>
+<meta name="description" content="I cut repeat admin out of retail marketing with AI workflows, in fixed-price two-week sprints. A person approves anything that spends money or reaches customers. Melbourne, Australia.">
+<meta name="theme-color" content="#E8622C">
+<meta property="og:title" content="Savvy Automation: AI workflows for retail marketing teams">
+<meta property="og:description" content="Fixed-price two-week sprints that cut repeat admin out of retail marketing. Melbourne, Australia.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23E8622C'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-weight='700' font-size='28' text-anchor='middle' fill='white'%3ESA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--orange:#E8622C;--ink:#1A1A1A;--grey:#5E5E5E;--light:#F5F5F5;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;color-scheme:light}
+body{font-family:Poppins,Inter,"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:var(--white);line-height:1.6;font-size:18px;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:10px 16px;z-index:10}
+.skip:focus{left:8px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+header{padding:16px 0}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;font-size:19px;letter-spacing:-.3px;line-height:1.1;white-space:nowrap}
+.mark{width:36px;height:36px;flex:none;background:var(--orange);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px;line-height:1}
+nav{display:flex;align-items:center;gap:22px;font-size:16px;font-weight:500}
+nav a{text-decoration:none;white-space:nowrap}
+nav a:hover{text-decoration:underline}
+nav a.btn{font-size:16px;padding:11px 20px}
+.btn{display:inline-block;background:var(--orange);color:#fff;font-weight:700;font-size:19px;padding:16px 30px;text-decoration:none;line-height:1.2;white-space:nowrap}
+.btn:hover{background:var(--ink)}
+.btn.ink{background:var(--ink)}
+.btn.ink:hover{background:#fff;color:var(--ink)}
+.hero{padding:56px 0 80px}
+.eyebrow{font-size:15px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--grey);margin-bottom:20px}
+h1{font-size:clamp(38px,6.4vw,68px);line-height:1.04;font-weight:800;letter-spacing:-.04em;max-width:900px}
+h1 .a{color:var(--orange)}
+.lead{font-size:clamp(19px,2.2vw,23px);margin-top:28px;max-width:760px;line-height:1.5}
+.cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:32px}
+.cta-row a.text{font-weight:600;font-size:17px}
+section{padding:80px 0}
+section.light{background:var(--light)}
+h2{font-size:clamp(30px,4.2vw,44px);line-height:1.1;font-weight:800;letter-spacing:-.03em;margin-bottom:12px}
+.intro{color:var(--grey);max-width:680px;margin-bottom:44px;font-size:19px}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.card{background:var(--light);padding:34px 32px}
+section.light .card{background:#fff}
+.num{font-size:clamp(46px,6vw,64px);font-weight:800;letter-spacing:-.04em;line-height:1;color:var(--orange);white-space:nowrap}
+.card h3{font-size:21px;line-height:1.3;font-weight:700;margin:14px 0 10px;letter-spacing:-.01em}
+.card p{font-size:16.5px;color:var(--grey);line-height:1.55}
+.card.wide{grid-column:1/-1}
+.card .word{font-size:clamp(34px,4.6vw,48px);font-weight:800;letter-spacing:-.04em;line-height:1.05;color:var(--orange)}
+.note{font-size:15px;color:var(--grey);margin-top:28px;max-width:760px}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:36px}
+.three h3,.steps h3{font-size:21px;font-weight:700;margin-bottom:8px;letter-spacing:-.01em}
+.three p,.steps p{font-size:17px;color:var(--grey)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;counter-reset:s}
+.steps div.s{counter-increment:s}
+.steps div.s::before{content:counter(s);display:block;font-size:56px;font-weight:800;color:var(--orange);line-height:1;margin-bottom:14px}
+.dark{background:var(--ink);color:#fff}
+.dark .intro{color:#CFCFCF}
+.dark .num{color:var(--orange)}
+.ai-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:start}
+.ai-grid h3{font-size:24px;font-weight:700;margin-bottom:10px;letter-spacing:-.01em}
+.ai-grid p{color:#DADADA;font-size:17px}
+.ai-grid .stack p{margin-bottom:24px}
+.ai-grid ul{list-style:none;margin-top:6px}
+.ai-grid li{padding:14px 0;border-top:1px solid #3A3A3A;font-size:17px;color:#EDEDED}
+.ai-grid li:first-child{border-top:0;padding-top:0}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.about p{margin-bottom:18px}
+.facts{list-style:none}
+.facts li{padding:14px 0;border-top:1px solid #E3E3E3;font-size:17px}
+.facts li:first-child{border-top:0;padding-top:0}
+.facts b{display:block;font-size:15px;color:var(--grey);font-weight:600;margin-bottom:2px}
+details{border-top:1px solid #E3E3E3;padding:20px 0}
+details:last-of-type{border-bottom:1px solid #E3E3E3}
+summary{font-weight:700;font-size:19px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:26px;line-height:1;color:var(--orange)}
+details[open] summary::after{content:"\2212"}
+details p{margin-top:12px;color:var(--grey);font-size:17px;max-width:760px}
+.cta{background:var(--orange);color:var(--ink);padding:88px 0}
+.cta h2{font-size:clamp(32px,5vw,56px);max-width:820px;color:#fff;margin-bottom:20px}
+.cta p{font-size:20px;max-width:640px;margin-bottom:34px;font-weight:500}
+footer{padding:36px 0;font-size:15px;color:var(--grey)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+@media (max-width:860px){
+  .cards,.three,.steps,.ai-grid,.about{grid-template-columns:1fr}
+  .ai-grid,.about{gap:36px}
+  .three,.steps{gap:32px}
+  nav a:not(.btn){display:none}
+  section{padding:60px 0}
+  .hero{padding:44px 0 64px}
+  .card{padding:28px 24px}
+}
+@media (max-width:420px){
+  .btn{padding:15px 22px;font-size:18px}
+  .brand{font-size:17px;gap:8px}
+  .mark{width:32px;height:32px;font-size:13px}
+  nav a.btn{padding:10px 16px;font-size:15px}
+  .hero{padding:36px 0 56px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Savvy Automation home"><span class="mark" aria-hidden="true">SA</span>Savvy Automation</a>
+    <nav aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#ai">AI</a>
+      <a href="#sprint">How it works</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn" href="mailto:sush@savvyautomation.si?subject=15-minute%20call">Book a call</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap">
+    <p class="eyebrow">Melbourne, Australia</p>
+    <h1>AI workflows that cut the <span class="a">repeat admin</span> out of retail marketing.</h1>
+    <p class="lead">Promo calendars, approvals, reporting and customer questions, built into the tools your team already uses. A person signs off anything that spends money or reaches customers.</p>
+    <div class="cta-row">
+      <a class="btn" href="mailto:sush@savvyautomation.si?subject=15-minute%20call">Book a 15-minute call</a>
+      <a class="text" href="#work">See the results</a>
+    </div>
+  </div>
+</section>
+
+<section class="light" id="work">
+  <div class="wrap">
+    <h2>Results from my previous roles</h2>
+    <p class="intro">Six results with the dates and the basis for each, then my most recent role.</p>
+    <div class="cards">
+      <article class="card">
+        <div class="num">$80m</div>
+        <h3>Online revenue at Total Tools, up 19.4% year on year</h3>
+        <p>Budget set by sales potential and channel return, an SEO turnaround, and separate acquisition and remarketing audiences. Company sales rose from $900m to $1bn+ (FY23 vs FY22), a team result.</p>
+      </article>
+      <article class="card">
+        <div class="num">20x</div>
+        <h3>ROAS for UNIQLO, up from 4.5x</h3>
+        <p>The account rebuilt around site architecture and category performance, with extensive negative keywords and placement exclusions, and bids raised on winners. February to August 2021, at a digital agency.</p>
+      </article>
+      <article class="card">
+        <div class="num">+120%</div>
+        <h3>SEM revenue at World Vision, on 20% more spend</h3>
+        <p>Organic search went from an 8% decline to an 18% increase year on year, on a smaller media budget. Child Sponsorship grew 7% after seven years of decline. 2017 to 2019.</p>
+      </article>
+      <article class="card">
+        <div class="num">+74%</div>
+        <h3>SEM revenue at Total Tools, on 17% more ad spend</h3>
+        <p>Google Shopping tiered by ROAS, non-performing products moved to a separate long-tail campaign, and product data enriched. October 2021 to June 2023.</p>
+      </article>
+      <article class="card">
+        <div class="num">60% vs 46%</div>
+        <h3>Second-shop rate: spend-and-get against other promotions</h3>
+        <p>Total Tools' Insider loyalty programme, 1m+ members. I owned set-up, execution and reporting. First-shop transactions, revenue and average order value did not change. July 2023 to February 2025.</p>
+      </article>
+      <article class="card">
+        <div class="num">~125 hrs</div>
+        <h3>A month saved for a four-person marketing team (estimated)</h3>
+        <p>A budget pacing sheet, two channel-picker tools, and a loyalty FAQ library and points calculator. Estimated avoided time, not a time study.</p>
+      </article>
+      <article class="card wide">
+        <div class="word">Festool Australia</div>
+        <h3>Led marketing for a premium power tool brand, with a team of six</h3>
+        <p>Omni-channel across in-store, digital, CRM, social and dealer channels. Devised the brand's first Australian brand campaign, launched its TikTok channel from scratch, and led its first AI adoption. The dollar and percentage results are confidential, so I have not published them.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>What I build</h2>
+    <p class="intro">One process at a time, in the tools you already have.</p>
+    <div class="three">
+      <div>
+        <h3>Marketing workflows</h3>
+        <p>Briefs, approvals, bookings and wrap-up reports in one place, with reminders and a status view. AI drafts, your team signs off.</p>
+      </div>
+      <div>
+        <h3>Reporting and pacing tools</h3>
+        <p>Budget pacing, channel pickers and dashboards in Google Sheets or Excel, fed by your platforms, so nobody exports data by hand.</p>
+      </div>
+      <div>
+        <h3>Answers and calculators</h3>
+        <p>FAQ libraries and calculators for loyalty points and promotion rules, so the team stops answering the same question again and again.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="light" id="sprint">
+  <div class="wrap">
+    <h2>A two-week sprint, at a fixed price</h2>
+    <p class="intro">One process, mapped and built. You can stop after week one and keep the map.</p>
+    <div class="steps">
+      <div class="s">
+        <h3>Week 1: Map</h3>
+        <p>I interview the people who run the process, document how it works today, and measure a baseline: hours, handoffs and brief-to-live time. We agree the target design.</p>
+      </div>
+      <div class="s">
+        <h3>Week 2: Build</h3>
+        <p>I build the intake form, stages, approvals, reminders and a status view, plus templates. I train your team and hand over a one-page guide.</p>
+      </div>
+      <div class="s">
+        <h3>Day 30: Measure</h3>
+        <p>We compare hours saved, return and revenue against the week-one baseline.</p>
+      </div>
+    </div>
+    <p class="note">What I need from you: one process owner, up to three hours of interviews, a test workspace, and sample briefs or reports with sensitive details removed.</p>
+  </div>
+</section>
+
+<section class="dark" id="ai">
+  <div class="wrap">
+    <h2>AI work I have built and run</h2>
+    <p class="intro">Built for marketing teams, with a person in control of every action that matters.</p>
+    <div class="ai-grid">
+      <div class="stack">
+        <div class="num">90+</div>
+        <h3 style="margin-top:14px">Retail Marketing OS</h3>
+        <p>An AI system with 90+ retail marketing skills that I built. It takes a plain-English problem to a strategy and plan, with its reasoning shown. Every spend, send and publish action waits for human approval. Repeated corrections become brand rules through a learning log.</p>
+        <p>Built with Next.js and Supabase, hosted on Vercel.</p>
+        <a class="btn" href="https://retail-marketing-os.vercel.app/" rel="noopener">See the live app</a>
+      </div>
+      <div>
+        <ul>
+          <li><strong>AI adoption in a marketing team.</strong> Led the first AI adoption in the marketing team at Festool Australia, with Claude, Microsoft Copilot and n8n, under a tool-selection and data-governance model.</li>
+          <li><strong>AI vision and roadmap.</strong> Partnered with the managing director to define the AI vision and roadmap for the business.</li>
+          <li><strong>Agents and skills.</strong> Content repurposing across channels, SEO and AI-search content with human review, branded decks and landing pages, and customer-service case routing.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap about">
+    <div>
+      <h2>Who you work with</h2>
+      <p>I'm Sush Padhye, a marketing leader in Melbourne with 12+ years across retail, ecommerce and agency work.</p>
+      <p>I have managed a $4m+ annual marketing budget at Total Tools, led teams of up to six, and led AI adoption in a marketing team. That is why the workflows I build fit the budgets, approvals and reporting a marketing team already has.</p>
+    </div>
+    <ul class="facts">
+      <li><b>Recent roles</b>Total Tools, Festool Australia</li>
+      <li><b>Agency and non-profit</b>The Pistol (digital agency), World Vision Australia</li>
+      <li><b>Recognition</b>Australian Retail Innovators omni-channel excellence award (2023), Microsoft Advertising Celebrated Partner award (agency, 2020), Festival of Media APAC Best Integrated Campaign (World Vision, 2019)</li>
+      <li><b>Speaking</b>eTail Connect (2022), eTail Australia (2023), Masterclassing (2021)</li>
+    </ul>
+  </div>
+</section>
+
+<section class="light" id="faq">
+  <div class="wrap">
+    <h2>Questions</h2>
+    <details>
+      <summary>What does it cost?</summary>
+      <p>A fixed price for the first piece of work, quoted after a 15-minute call. You pay half to start and half on handover.</p>
+    </details>
+    <details>
+      <summary>What tools do you build in?</summary>
+      <p>The ones your team already uses: Google Sheets, Excel, Microsoft Copilot, Gemini, n8n and similar. I do not ask you to adopt a new platform.</p>
+    </details>
+    <details>
+      <summary>What happens to our data?</summary>
+      <p>I work only with the data you choose to share, inside your approved tools, under your NDA. I do not put your commercial details into personal AI accounts.</p>
+    </details>
+    <details>
+      <summary>What if the AI gets something wrong?</summary>
+      <p>A person approves anything that goes to customers or spends money. The workflows are built around that sign-off.</p>
+    </details>
+    <details>
+      <summary>Where are you based?</summary>
+      <p>Melbourne, Australia. I work Australian hours and can work with teams in other time zones by arrangement.</p>
+    </details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Send me your numbers and what you have tried.</h2>
+    <p>I will tell you where I would start, and quote a fixed price for the first piece of work.</p>
+    <a class="btn ink" href="mailto:sush@savvyautomation.si?subject=15-minute%20call">Book a 15-minute call</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Savvy Automation, Melbourne, Australia</span>
+    <span>sush@savvyautomation.si</span>
+    <span>&copy; 2026 Sush Padhye</span>
+  </div>
+</footer>
+</body>
+</html>
