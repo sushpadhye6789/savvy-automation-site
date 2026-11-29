@@ -89,6 +89,14 @@ details p{margin-top:12px;color:var(--grey);font-size:17px;max-width:760px}
 .cta p{font-size:20px;max-width:640px;margin-bottom:34px;font-weight:500}
 footer{padding:36px 0;font-size:15px;color:var(--grey)}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+.logos{margin-top:56px;padding-top:28px;border-top:1px solid #E3E3E3}
+.logos p{font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--grey);margin-bottom:22px}
+.logos ul{list-style:none;display:flex;flex-wrap:wrap;align-items:center;gap:28px 56px}
+.logos img{display:block;width:auto;filter:grayscale(1);opacity:.7;transition:filter .2s,opacity .2s}
+.logos img:hover{filter:none;opacity:1}
+.logos img.fe{filter:grayscale(1) brightness(.6)}.logos img.fe:hover{filter:none}
+.logos .tt{height:46px}.logos .fe{height:22px}.logos .uq{height:46px}.logos .wv{height:30px}
+@media (max-width:420px){.logos ul{gap:22px 36px}.logos .tt,.logos .uq{height:38px}.logos .fe{height:18px}.logos .wv{height:25px}}
 @media (max-width:860px){
   .cards,.three,.steps,.ai-grid,.about{grid-template-columns:1fr}
   .ai-grid,.about{gap:36px}
@@ -131,6 +139,15 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
     <div class="cta-row">
       <a class="btn" href="mailto:sush@savvyautomation.si?subject=15-minute%20call">Book a 15-minute call</a>
       <a class="text" href="#work">See the results</a>
+    </div>
+    <div class="logos">
+      <p>Brands I have marketed</p>
+      <ul>
+        <li><img class="tt" src="img/total-tools.png" alt="Total Tools" width="113" height="46"></li>
+        <li><img class="fe" src="img/festool.png" alt="Festool" width="168" height="22"></li>
+        <li><img class="uq" src="img/uniqlo.png" alt="UNIQLO" width="46" height="46"></li>
+        <li><img class="wv" src="img/world-vision.png" alt="World Vision" width="144" height="30"></li>
+      </ul>
     </div>
   </div>
 </section>
