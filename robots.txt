@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://savvyautomation.com.au/sitemap.xml
