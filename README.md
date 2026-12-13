@@ -1,3 +1,3 @@
 # Savvy Automation site
 
-Single-page static site for savvyautomation.si. No build step: deploy the repo root as static files.
+Single-page static site for savvyautomation.com.au. No build step: deploy the repo root as static files.
