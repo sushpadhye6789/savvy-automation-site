@@ -1,0 +1,10 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [{ "type": "host", "value": "(www\\.)?savvyautomation\\.si" }],
+      "destination": "https://savvyautomation.com.au/$1",
+      "permanent": true
+    }
+  ]
+}
